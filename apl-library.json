@@ -1,0 +1,20 @@
+{
+  "name": "proteus",
+  "package": "proteus",
+  "version": "1.0.0",
+  "title": "مكتبة proteus للغة APL",
+  "description": "مكتبة proteus للغة APL. كلمات عربية للغة APL تلف حزمة proteus.",
+  "entry": "proteus_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "proteus"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "proteus"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-proteus"
+}
